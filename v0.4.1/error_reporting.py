@@ -9,12 +9,9 @@ from PySide6.QtCore import QTimer
 from PySide6.QtWidgets import QApplication, QMessageBox, QWidget
 
 
-ISSUE_URL = ""
-
-
 def issue_report_guidance() -> str:
     return (
-        "문제가 반복되면 GitHub Issue에 제보해 주세요.\n"
+        "문제가 반복되면 오류 내용과 재현 절차를 기록해 주세요.\n"
         
         "제보에는 실행 순서, 오류 메시지, ImageDiary 버전을 포함해 주세요."
     )
